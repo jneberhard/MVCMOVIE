@@ -51,6 +51,30 @@ public static class SeedData
                     Genre = "Western",
                     Rating = "NR",
                     Price = 3.99M
+                },
+                new Movie
+                {
+                    Title = "Zootopia 2",
+                    ReleaseDate = DateTime.Parse("2025-11-26"),
+                    Genre = "Action Comedy",
+                    Rating = "PG",
+                    Price = 19.99M
+                },
+                new Movie
+                {
+                    Title = "Wicked For Good",
+                    ReleaseDate = DateTime.Parse("2025-11-21"),
+                    Genre = "Fantasy Musical Drama",
+                    Rating = "PG",
+                    Price = 19.99M
+                },
+                new Movie
+                {
+                    Title = "We Are Marshall",
+                    ReleaseDate = DateTime.Parse("2006-11-22"),
+                    Genre = "Drama",
+                    Rating = "PG",
+                    Price = 7.99M
                 }
             );
             context.SaveChanges();
